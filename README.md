@@ -3,7 +3,7 @@
 A machine learning-based system for detecting mental health indicators (specifically depression) from text/tweets using Natural Language Processing and Logistic Regression.
 
 # live website link
- https://mentalhealthdetection-oootyagi.streamlit.app/
+ https://mentalhealthdetection-oootyagi.streamlit.app/  
 
 
 
